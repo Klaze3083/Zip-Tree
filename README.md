@@ -12,7 +12,7 @@ Based on the original paper: [Zip Trees — Tarjan et al. (2019)](https://arxiv.
 | File | Description |
 |------|-------------|
 | `zip_tree.cpp` | Full C++ implementation with all operations |
-| `Zip_Trees.pptx` | Presentation covering theory, operations, and comparison with other BSTs |
+| `Zip_Trees.pdf` | Presentation covering theory, operations, and comparison with other BSTs |
 
 ---
 
